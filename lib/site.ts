@@ -171,6 +171,39 @@ export const galleryItems = [
     width: 788,
     height: 1400,
   },
+  {
+    id: "all-in-meat",
+    title: "All In Meat",
+    description:
+      "Matching fleet wrap that turns every vehicle into a rolling menu.",
+    category: "Commercial Wraps",
+    vehicle: "Cargo Van",
+    src: "/assets/all-in-meat-car.jpeg",
+    width: 1080,
+    height: 1920,
+  },
+  {
+    id: "gt-flooring",
+    title: "G&T Flooring LLC",
+    description:
+      "Clean commercial van wrap that sells remodeling work at a glance.",
+    category: "Commercial Wraps",
+    vehicle: "Cargo Van",
+    src: "/assets/gt-flooring-van.jpeg",
+    width: 1152,
+    height: 2048,
+  },
+  {
+    id: "river-coating",
+    title: "River Coating Concrete",
+    description:
+      "Full van wrap that shows the floor finish before the first handshake.",
+    category: "Commercial Wraps",
+    vehicle: "Cargo Van",
+    src: "/assets/river-coating-van.jpeg",
+    width: 1152,
+    height: 2048,
+  },
 ] as const;
 
 export type GalleryItem = (typeof galleryItems)[number];
